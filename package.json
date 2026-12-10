@@ -9,7 +9,7 @@
 	},
 	"dependencies": {
 		"dotenv": "^18.0.10",
-		"firebase": "^13.4.0",
+		"firebase": "^13.5.0",
 		"next": "^16.5.1",
 		"next-seo": "^7.3.0",
 		"react": "^19.3.1",
